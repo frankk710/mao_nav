@@ -800,6 +800,13 @@ export const mockData = {
           "url": "https://ip.net.coffee/link/",
           "description": "IP连通性测试",
           "icon": "https://www.faviconextractor.com/favicon/ip.net.coffee"
+        },
+        {
+          "id": "site-1793863482188",
+          "name": "iptest.us",
+          "url": "https://iptest.us/",
+          "description": "佬王推荐iptest.us",
+          "icon": "https://a.favicon.im/iptest.us?larger=tru"
         }
       ]
     },
@@ -2258,6 +2265,13 @@ export const mockData = {
           "url": "https://build.nvidia.com/settings/api-keys",
           "description": "英伟达免费api",
           "icon": "https://favicon.im/build.nvidia.com?larger=true"
+        },
+        {
+          "id": "site-1793863514875",
+          "name": "openrouter",
+          "url": "https://openrouter.ai/",
+          "description": "佬王推荐免费不限量-OneNote",
+          "icon": "https://www.faviconextractor.com/favicon/openrouter.ai"
         }
       ]
     }
