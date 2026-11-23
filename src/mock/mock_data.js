@@ -1451,6 +1451,20 @@ export const mockData = {
           "url": "https://ipv64.net/account?login",
           "description": "免费域名ipv64.net、ipv64.de、home64.de",
           "icon": "https://www.faviconextractor.com/favicon/ipv64.net"
+        },
+        {
+          "id": "site-1795416522969",
+          "name": "my.furry.box",
+          "url": "https://my.furry.box/",
+          "description": "zxc.xwx.me 100积分兑换永久域名",
+          "icon": "https://www.faviconextractor.com/favicon/my.furry.box"
+        },
+        {
+          "id": "site-1795421182815",
+          "name": "yunamo.com",
+          "url": "https://yunamo.com/dashboard",
+          "description": "loc.cc 免费域名",
+          "icon": "https://www.faviconextractor.com/favicon/yunamo.com"
         }
       ]
     },
