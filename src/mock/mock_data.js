@@ -2286,6 +2286,13 @@ export const mockData = {
           "url": "https://openrouter.ai/",
           "description": "佬王推荐免费不限量-OneNote",
           "icon": "https://www.faviconextractor.com/favicon/openrouter.ai"
+        },
+        {
+          "id": "site-1796803109709",
+          "name": "星驰API",
+          "url": "https://xingchiapi.com/",
+          "description": "签到、公益",
+          "icon": "https://www.faviconextractor.com/favicon/xingchiapi.com"
         }
       ]
     }
